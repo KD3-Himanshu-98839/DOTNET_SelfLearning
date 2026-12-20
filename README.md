@@ -1,11 +1,11 @@
-# DOTNet_DotNet_SelfLearning
+# DotNet_SelfLearning
 
 Implementation-only .NET Self-Learning assignment, covering Sessions 2, 4, 7, 9 and 10.
 
 ## How to run in Visual Studio
 
 1. Extract the ZIP to any local folder.
-2. Open **DOTNet_DotNet_SelfLearning.sln**.
+2. Open **DotNet_SelfLearning.sln**.
 3. Ensure .NET 8 SDK and Visual Studio's .NET desktop development workload are installed.
 4. Right-click the required project in Solution Explorer and select **Set as Startup Project**.
 5. Press **Ctrl+F5**. All questions in that session run in sequence; press Enter at the final console pause.
