@@ -1,8 +1,8 @@
 # Case Study: Online Food Ordering System (Backend API)
 
-**Submitted by:** Shashank
-**Roll No:** ____________
-**Subject:** ____________
+**Submitted by:** Himanshu Vinchurkar
+**Roll No:** 98839
+**Subject:** DotNET CaseStudy
 
 ## 1. Introduction
 Nowadays most of us order food from our phone. In this case study I have made the backend of a
